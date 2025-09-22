@@ -1,0 +1,34 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/opt/cpp/high_performance/sylar/log.cc
+log.h
+/opt/cpp/high_performance/sylar/log.h
+
+/opt/cpp/high_performance/sylar/log.h
+iostream
+-
+string
+-
+stdint.h
+-
+memory
+-
+list
+-
+sstream
+-
+fstream
+-
+map
+-
+vector
+-
+functional
+-
+

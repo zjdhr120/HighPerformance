@@ -1,0 +1,1 @@
+/usr/bin/c++    -rdynamic -O3 -g -std=c++11 -Wall -Wno-deprecated -Werror -Wno-unused-function    CMakeFiles/test.dir/test/test.cc.o  -o ../bin/test -rdynamic ../lib/libsylar.so -Wl,-rpath,/opt/cpp/high_performance/lib 

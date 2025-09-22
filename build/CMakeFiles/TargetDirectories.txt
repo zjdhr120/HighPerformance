@@ -1,0 +1,2 @@
+/opt/cpp/high_performance/build/CMakeFiles/sylar.dir
+/opt/cpp/high_performance/build/CMakeFiles/test.dir
